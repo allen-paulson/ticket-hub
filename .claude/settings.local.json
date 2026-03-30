@@ -9,7 +9,18 @@
       "Bash(pnpm install:*)",
       "Bash(pnpm add:*)",
       "Bash(yes \"\")",
-      "Bash(pnpm dlx:*)"
+      "Bash(pnpm dlx:*)",
+      "Bash(cp \"/c/Users/allen/OneDrive/Desktop/ai/ticket-hub/.env\" \"/c/Users/allen/OneDrive/Desktop/ai/ticket-hub/.env.local\")",
+      "Bash(\"/c/Users/allen/OneDrive/Desktop/ai/ticket-hub/.env.local\")",
+      "Bash(mkdir -p /c/Users/allen/OneDrive/Desktop/ai/ticket-hub/src/app/\\\\\\(public\\\\\\)/events/[slug])",
+      "Bash(mkdir -p /c/Users/allen/OneDrive/Desktop/ai/ticket-hub/src/app/\\\\\\(public\\\\\\)/booking/[showtimeId]/seats)",
+      "Bash(mkdir -p /c/Users/allen/OneDrive/Desktop/ai/ticket-hub/src/app/\\\\\\(public\\\\\\)/booking/[showtimeId]/confirmation)",
+      "Bash(grep:*)",
+      "Bash(ls \"/c/Users/allen/OneDrive/Desktop/ai/ticket-hub/src/app/\\(public\\)/\")",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm db:push)",
+      "Bash(pnpm db:seed)"
     ]
   }
 }
