@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm create:*)",
+      "Bash(npm --version)",
+      "Bash(cd /tmp)",
+      "Bash(rm -rf tickethub-temp)",
+      "Bash(yes no:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm add:*)",
+      "Bash(yes \"\")",
+      "Bash(pnpm dlx:*)"
+    ]
+  }
+}
